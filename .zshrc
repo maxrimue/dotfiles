@@ -6,7 +6,6 @@ alias upd="brew update"
 alias upg="brew upgrade"
 alias out="brew outdated"
 
-alias alterbumms="arch -x86_64"
 alias xcode="open"
 
 alias gco="git checkout"
@@ -24,6 +23,7 @@ export BAT_THEME="Catppuccin Mocha"
 
 export XDG_CONFIG_HOME="$SCRIPT_PATH"
 export HOMEBREW_BUNDLE_FILE_GLOBAL="$SCRIPT_PATH/Brewfile"
+export HOMEBREW_BUNDLE_DUMP_NO_VSCODE=true
 export STARSHIP_CONFIG="$SCRIPT_PATH/starship.toml"
 
 ### PROMPT
