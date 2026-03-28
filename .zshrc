@@ -36,6 +36,8 @@ export BAT_THEME="Catppuccin Mocha"
 
 export HOMEBREW_BUNDLE_FILE_GLOBAL="$SCRIPT_PATH/Brewfile"
 export HOMEBREW_BUNDLE_DUMP_NO_VSCODE=true
+export HOMEBREW_BUNDLE_DUMP_NO_GO=true
+
 export STARSHIP_CONFIG="$SCRIPT_PATH/starship.toml"
 
 
