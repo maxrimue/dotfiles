@@ -1,4 +1,4 @@
-SCRIPT_PATH="${0:A:h}"
+SCRIPT_PATH="${${(%):-%x}:A:h}"
 
 
 ### PROMPT
@@ -33,6 +33,8 @@ export GPG_TTY=$(tty)
 
 export LANG="en_US.UTF-8"
 export BAT_THEME="Catppuccin Mocha"
+
+export RTK_TELEMETRY_DISABLED=1
 
 export HOMEBREW_BUNDLE_FILE_GLOBAL="$SCRIPT_PATH/Brewfile"
 export HOMEBREW_BUNDLE_DUMP_NO_VSCODE=true
