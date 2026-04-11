@@ -1,6 +1,6 @@
 # dotfiles
 
-Personal macOS dotfiles for zsh, Starship, and Homebrew.
+Personal macOS dotfiles for zsh, Starship, and Homebrew. The Brewfile tracks shell environment dependencies only.
 
 ## Setup
 
@@ -17,12 +17,11 @@ This configures: Starship prompt, zsh-autosuggestions, zsh-syntax-highlighting, 
 Then install packages:
 
 ```sh
-load-homebrew
+dotfiles-get-deps
 ```
 
 ## Homebrew
 
-The `Brewfile` is used as the global bundle file. Two shell functions manage it:
+The `Brewfile` tracks shell environment dependencies and is used as the global bundle file. Install with:
 
-- `persist-homebrew` — dump current Homebrew state to `Brewfile`
-- `load-homebrew` — install all packages from `Brewfile`
+- `dotfiles-get-deps` — install all packages from `Brewfile`

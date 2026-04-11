@@ -45,10 +45,6 @@ export STARSHIP_CONFIG="$SCRIPT_PATH/starship.toml"
 
 ### FUNCTIONS
 
-persist-homebrew() {
-    brew bundle dump --global --force
-}
-
-load-homebrew() {
+dotfiles-get-deps() {
     brew bundle --global
 }
