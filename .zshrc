@@ -1,6 +1,20 @@
 SCRIPT_PATH="${${(%):-%x}:A:h}"
 
 
+### HISTORY
+
+HISTFILE="$HOME/.zsh_history"
+HISTSIZE=50000
+SAVEHIST=50000
+setopt SHARE_HISTORY          # write immediately and share across open tabs
+setopt EXTENDED_HISTORY       # store timestamps
+setopt HIST_IGNORE_ALL_DUPS   # re-running a command drops its older copy
+setopt HIST_SAVE_NO_DUPS
+setopt HIST_FIND_NO_DUPS
+setopt HIST_IGNORE_SPACE      # commands prefixed with a space aren't saved
+setopt HIST_REDUCE_BLANKS
+
+
 ### PROMPT
 
 eval "$(starship init zsh)"
@@ -36,15 +50,8 @@ export BAT_THEME="Catppuccin Mocha"
 
 export RTK_TELEMETRY_DISABLED=1
 
-export HOMEBREW_BUNDLE_FILE_GLOBAL="$SCRIPT_PATH/Brewfile"
 export HOMEBREW_BUNDLE_DUMP_NO_VSCODE=true
 export HOMEBREW_BUNDLE_DUMP_NO_GO=true
 
 export STARSHIP_CONFIG="$SCRIPT_PATH/starship.toml"
 
-
-### FUNCTIONS
-
-dotfiles-get-deps() {
-    brew bundle --global
-}
